@@ -1,0 +1,11 @@
+{
+  "version": "0.7.5",
+  "atmosphere": "1.12.3",
+  "hekate": "6.5.6",
+  "download": "https://github.com/minkaxy/AMSUpdater/releases/download/v0.7.5/update.zip",
+  "sha256": "bf78c194c0efcb57a28345feb860563b38f440047db1764e5e44239a6f4733f3",
+  "size": 609381477,
+  "changelog": [
+    "0.7.5"
+  ]
+}
